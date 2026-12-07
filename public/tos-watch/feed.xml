@@ -5,8 +5,22 @@
     <link>https://dliamkin.com/projects/tos-watch</link>
     <description>Automated nightly monitoring of terms-of-service and policy documents. Entries describe detected changes in neutral, plain English. Not legal advice; not affiliated with any monitored service.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 03 Nov 2026 17:54:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:53:31 GMT</lastBuildDate>
     <atom:link href="https://dliamkin.com/tos-watch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UF Medical Physiology Online · Privacy, Terms &amp; Cookies Policies - change detected 2026-12-07</title>
+      <link>https://dliamkin.com/projects/tos-watch</link>
+      <guid isPermaLink="false">uf-med-physiology/privacy-terms-cookies-policies/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The only detected change is the removal of a stray heading/label word (&quot;Policies&quot;) between two unchanged sections; no substantive text or policy content was altered.</description>
+    </item>
+    <item>
+      <title>Google · Privacy Policy - change detected 2026-12-07</title>
+      <link>https://dliamkin.com/projects/tos-watch</link>
+      <guid isPermaLink="false">google/privacy-policy/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This update primarily renames the 'Personalized Recommendations in Search services' setting to 'Search Services Personalization' throughout the policy, reorganizes how labeled places (like home or work) are categorized as collected data, and expands the description of Web &amp; App Activity to explicitly mention visits to ad-partner websites. It also broadens the stated location-data granularity protection from search-specific contexts to saved location history generally. (5 changes detected by automated comparison - see the full entry for excerpts and details.)</description>
+    </item>
     <item>
       <title>Anthropic · Privacy Policy - change detected 2026-11-03</title>
       <link>https://dliamkin.com/projects/tos-watch</link>

@@ -1,5 +1,88 @@
 [
   {
+    "id": "uf-med-physiology/privacy-terms-cookies-policies/2026-12-07",
+    "service_id": "uf-med-physiology",
+    "service_name": "UF Medical Physiology Online",
+    "document_label": "Privacy, Terms & Cookies Policies",
+    "document_url": "https://distance.physiology.med.ufl.edu/privacy-terms-cookies-policies/",
+    "detected_at": "2026-12-07",
+    "report": {
+      "substantive": false,
+      "cosmetic_note": "The only detected change is the removal of a stray heading/label word (\"Policies\") between two unchanged sections; no substantive text or policy content was altered.",
+      "changes": [],
+      "summary": "The only change detected is the removal of a single stray word, with no effect on policy content."
+    },
+    "model": "claude-sonnet-5",
+    "pipeline_version": "1.1.1"
+  },
+  {
+    "id": "google/privacy-policy/2026-12-07",
+    "service_id": "google",
+    "service_name": "Google",
+    "document_label": "Privacy Policy",
+    "document_url": "https://policies.google.com/privacy",
+    "detected_at": "2026-12-07",
+    "report": {
+      "substantive": true,
+      "cosmetic_note": null,
+      "changes": [
+        {
+          "title": "Renaming of 'Personalized Recommendations in Search services' to 'Search Services Personalization'",
+          "category": "privacy_and_data",
+          "new_excerpt": "When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you",
+          "old_excerpt": "When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you",
+          "explanation": "The policy renames a previously described setting ('Personalized Recommendations in Search services') to 'Search Services Personalization' throughout the document. The described function appears unchanged, only the label differs.",
+          "practical_effect": "Users looking for this control under its old name in account settings or help pages may need to look for the new name instead.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Web & App Activity now explicitly covers ad-partner site visits",
+          "category": "privacy_and_data",
+          "new_excerpt": "such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account",
+          "old_excerpt": "that use Google services is saved with Web & App Activity in your Google Account and used to improve Google services",
+          "explanation": "The description of what Web & App Activity can save was expanded to explicitly mention visits to websites that partner with Google to run ads, as an example of third-party activity covered by this setting.",
+          "practical_effect": "Users are now given a concrete example clarifying that visiting ad-partner websites can be recorded under Web & App Activity if enabled.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Removal of search labels (home/work) from general activity data example",
+          "category": "privacy_and_data",
+          "new_excerpt": "Activity on Google services, such as from your searches",
+          "old_excerpt": "Activity on Google services, such as from your searches or places you label like home or work",
+          "explanation": "The example of 'places you label like home or work' was removed from the general 'Activity on Google services' data category and instead listed as its own separate data type elsewhere in the document.",
+          "practical_effect": "This reorganizes how labeled places (like home or work) are categorized as collected data, without clearly changing what data is actually collected.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Location history precision description changed from search-specific to general history",
+          "category": "privacy_and_data",
+          "new_excerpt": "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of…",
+          "old_excerpt": "When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the…",
+          "explanation": "The text describing location data granularity was broadened from applying specifically to 'when you search for something using a general area' to applying to 'location data saved in your history' generally.",
+          "practical_effect": "The stated minimum area/population threshold for location privacy protection now appears to apply more broadly to saved location history, not just to search queries.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Minor wording change regarding account settings label",
+          "category": "privacy_and_data",
+          "new_excerpt": "you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google…",
+          "old_excerpt": "you can adjust your privacy settings (like history and personalization controls) to make choices about whether we save some types of data to your Google…",
+          "explanation": "The term 'personalization controls' was changed to 'personalization settings' and 'Google account' was capitalized to 'Google Account'.",
+          "practical_effect": "This is a wording adjustment with no apparent change to user rights or data practices.",
+          "impact": "neutral",
+          "severity": "low"
+        }
+      ],
+      "summary": "This update primarily renames the 'Personalized Recommendations in Search services' setting to 'Search Services Personalization' throughout the policy, reorganizes how labeled places (like home or work) are categorized as collected data, and expands the description of Web & App Activity to explicitly mention visits to ad-partner websites. It also broadens the stated location-data granularity protection from search-specific contexts to saved location history generally."
+    },
+    "model": "claude-sonnet-5",
+    "pipeline_version": "1.1.1"
+  },
+  {
     "id": "anthropic/privacy-policy/2026-11-03",
     "service_id": "anthropic",
     "service_name": "Anthropic",
