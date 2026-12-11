@@ -1,5 +1,209 @@
 [
   {
+    "id": "google/privacy-policy/2026-12-11",
+    "service_id": "google",
+    "service_name": "Google",
+    "document_label": "Privacy Policy",
+    "document_url": "https://policies.google.com/privacy",
+    "detected_at": "2026-12-11",
+    "report": {
+      "substantive": true,
+      "cosmetic_note": null,
+      "changes": [
+        {
+          "title": "Collection of age information from third parties",
+          "category": "privacy_and_data",
+          "new_excerpt": "We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+          "old_excerpt": null,
+          "explanation": "Google added a statement that it may obtain general age-range information about users from third parties, used to tailor age-appropriate experiences.",
+          "practical_effect": "Users may have inferred or reported age data about them collected from outside sources without directly providing it to Google.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Anonymization statement for service improvement data",
+          "category": "privacy_and_data",
+          "new_excerpt": "Where possible, we anonymize your information before using it for these purposes.",
+          "old_excerpt": null,
+          "explanation": "Google added language stating that, where feasible, information used to maintain and improve services is anonymized before use.",
+          "practical_effect": "Some data used for service improvement purposes may be anonymized, which can reduce identifiability risk for users.",
+          "impact": "favors_user",
+          "severity": "low"
+        },
+        {
+          "title": "Sharing YouTube content data with partners when directed",
+          "category": "privacy_and_data",
+          "new_excerpt": "we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising",
+          "old_excerpt": null,
+          "explanation": "Google added a new example describing that, when a user directs it to, information related to certain YouTube content is shared with partners to support content providers and improve advertising relevance.",
+          "practical_effect": "Users who take an action directing this sharing will have related information shared with third-party partners for advertising and content-support purposes.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Consent-based sharing clause broadened for YouTube advertising",
+          "category": "privacy_and_data",
+          "new_excerpt": "or for advertising on certain YouTube content where you direct us",
+          "old_excerpt": "Third parties with your consent, such as services that integrate with Google’s services.",
+          "explanation": "The list of circumstances where third parties receive data with user consent now explicitly includes advertising on certain YouTube content when directed by the user.",
+          "practical_effect": "This clarifies an additional scenario, tied to YouTube content and advertising, under which user data may be shared with third parties based on user direction.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Expanded harm-prevention purpose to include age-appropriate measures",
+          "category": "privacy_and_data",
+          "new_excerpt": "Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public.",
+          "old_excerpt": "Protect against harm to the rights, property or safety of Google, our users, or the public.",
+          "explanation": "The stated purpose for processing data to protect against harm now explicitly includes taking measures to ensure age-appropriate experiences for users.",
+          "practical_effect": "Google may use collected data, including information like age range, to apply age-related protections or restrictions to a user's experience.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Broader device/activity identifiers collected",
+          "category": "privacy_and_data",
+          "new_excerpt": "like IP address, crash reports, and system activity or other unique identifiers",
+          "old_excerpt": "like IP address, crash reports, and system activity",
+          "explanation": "The description of information collected about interactions between apps, browsers, and devices with Google services now explicitly includes other unique identifiers, in addition to IP address, crash reports, and system activity.",
+          "practical_effect": "Google's data collection about device and app interactions is described more broadly to include additional types of unique identifiers.",
+          "impact": "favors_provider",
+          "severity": "low"
+        },
+        {
+          "title": "New Consumer Health Privacy Notice referenced",
+          "category": "privacy_and_data",
+          "new_excerpt": "Consumer Health Privacy Notice",
+          "old_excerpt": null,
+          "explanation": "A new entry for a Consumer Health Privacy Notice was added to the list of service-specific privacy notices.",
+          "practical_effect": "Users can consult this new dedicated notice for additional information about how health-related data is handled by certain Google services.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Government data request explanation replaced with link to disclosure policies",
+          "category": "privacy_and_data",
+          "new_excerpt": "For more information about how Google responds to such requests, see our data disclosure policies.",
+          "old_excerpt": "Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or…",
+          "explanation": "The description of Google's internal review process for government data requests was removed and replaced with a reference directing users to separate data disclosure policies for details.",
+          "practical_effect": "Users no longer see the specific description of legal review and pushback practices directly in this document and must consult a separate policy for details.",
+          "impact": "unclear",
+          "severity": "low"
+        },
+        {
+          "title": "New state privacy law references added",
+          "category": "privacy_and_data",
+          "new_excerpt": "Louisiana Data Privacy Act",
+          "old_excerpt": null,
+          "explanation": "References to the Louisiana Data Privacy Act and Oklahoma Senate Bill 546 were added to the section listing applicable state privacy laws.",
+          "practical_effect": "Users in Louisiana and Oklahoma are now explicitly informed that these state-specific privacy laws apply to Google's handling of their data.",
+          "impact": "favors_user",
+          "severity": "low"
+        },
+        {
+          "title": "Illegal activity identification added to purposes list",
+          "category": "privacy_and_data",
+          "new_excerpt": "This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material.",
+          "old_excerpt": null,
+          "explanation": "A new statement was added clarifying that data use for detecting violations includes identifying and addressing illegal activity, specifically citing child sexual abuse material as an example.",
+          "practical_effect": "Google explicitly confirms that user activity data may be used to detect and address illegal content such as child sexual abuse material.",
+          "impact": "neutral",
+          "severity": "low"
+        }
+      ],
+      "summary": "Google's Privacy Policy was updated to add collection of age-range information from third parties, clarify anonymization of data used for service improvements, expand consent-based and harm-prevention data sharing to cover YouTube advertising and age-appropriate experiences, broaden collected device identifiers, add a Consumer Health Privacy Notice and references to Louisiana and Oklahoma state privacy laws, replace detailed language about legal request review with a link to separate disclosure policies, and clarify that activity data may be used to identify illegal content such as child sexual abuse material."
+    },
+    "model": "claude-sonnet-5",
+    "pipeline_version": "1.1.1"
+  },
+  {
+    "id": "anthropic/privacy-policy/2026-12-11",
+    "service_id": "anthropic",
+    "service_name": "Anthropic",
+    "document_label": "Privacy Policy",
+    "document_url": "https://www.anthropic.com/legal/privacy",
+    "detected_at": "2026-12-11",
+    "report": {
+      "substantive": true,
+      "cosmetic_note": null,
+      "changes": [
+        {
+          "title": "Profile information collection added",
+          "category": "privacy_and_data",
+          "new_excerpt": "Some of our Services may also allow you to create a username, upload a profile picture, or share other information as part of a profile",
+          "old_excerpt": null,
+          "explanation": "The policy now discloses that some services let users create profiles with usernames, pictures, or other information, which may be visible to other users or the public.",
+          "practical_effect": "Users who set up a profile should be aware that this information may be publicly or user-visible depending on their settings.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Audio and dictation data collection disclosed",
+          "category": "privacy_and_data",
+          "new_excerpt": "If you interact with audio features, such as dictation, your speech is converted to a text Input.",
+          "old_excerpt": null,
+          "explanation": "The policy adds a new description of how audio features like dictation are processed, stating that audio is converted to text and not retained by default, but can be opted into for sharing to improve AI models.",
+          "practical_effect": "Users using voice or dictation features now have disclosed terms about how their audio is handled, including an opt-in option to share recordings for model training.",
+          "impact": "neutral",
+          "severity": "medium"
+        },
+        {
+          "title": "Audio sharing opt-in for model training",
+          "category": "ai_and_automated_processing",
+          "new_excerpt": "You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models.",
+          "old_excerpt": null,
+          "explanation": "A new provision states that audio recordings and voice chat data can be shared with Anthropic to improve its AI models, and that this sharing is off by default.",
+          "practical_effect": "Users retain control since audio sharing requires an affirmative opt-in, but if enabled, their voice data may be used to train AI models.",
+          "impact": "neutral",
+          "severity": "medium"
+        },
+        {
+          "title": "Responsibility for sharing audio inputs",
+          "category": "content_and_ip_rights",
+          "new_excerpt": "granting Claude access to third-party services, sharing audio, or enabling Claude to retrieve or act on information—you are responsible for ensuring you have the necessary…",
+          "old_excerpt": "granting Claude access to third-party services, or instructing Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions,…",
+          "explanation": "The clause about user responsibility for having rights to provide Inputs now explicitly includes sharing audio, reflecting the addition of audio features.",
+          "practical_effect": "Users sharing audio with Claude are now explicitly responsible for ensuring they have the right to share that audio content.",
+          "impact": "favors_provider",
+          "severity": "low"
+        },
+        {
+          "title": "Expanded scope of safety review flagging",
+          "category": "privacy_and_data",
+          "new_excerpt": "your conversations or account are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research",
+          "old_excerpt": "your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research",
+          "explanation": "The policy expands the conditions under which opted-out Inputs and Outputs can still be used for model improvement, now including cases where the user's account, not just individual conversations, is flagged for safety review.",
+          "practical_effect": "Even users who opt out of model training may have their data used for training if their account as a whole is flagged, not just specific conversations.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Automated review of account activity for harm detection",
+          "category": "ai_and_automated_processing",
+          "new_excerpt": "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm.",
+          "old_excerpt": null,
+          "explanation": "A new provision discloses that Anthropic may use automated systems, including AI models, to review activity across a user's conversations and account to detect potential harm.",
+          "practical_effect": "Users' activity across multiple conversations and their account may be automatically analyzed by AI systems for safety purposes.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Clarified scope of third-party service data retrieval",
+          "category": "privacy_and_data",
+          "new_excerpt": "Claude may retrieve content and data from Third-Party Services you connect or interact with.",
+          "old_excerpt": "Claude may retrieve content and data from Third-Party Services you interact with.",
+          "explanation": "The description of which third-party services Claude may retrieve data from was broadened to include services a user has connected, not only those directly interacted with.",
+          "practical_effect": "Users who connect third-party integrations, even without direct interaction, may have data retrieved from those services by Claude.",
+          "impact": "favors_provider",
+          "severity": "low"
+        }
+      ],
+      "summary": "Anthropic's Privacy Policy was updated to add disclosures about profile information, audio/dictation data handling with an audio-sharing opt-in for model training, automated AI-based review of account activity for safety, and broadened language around data flagging and third-party service data retrieval."
+    },
+    "model": "claude-sonnet-5",
+    "pipeline_version": "1.1.1"
+  },
+  {
     "id": "uf-med-physiology/privacy-terms-cookies-policies/2026-12-07",
     "service_id": "uf-med-physiology",
     "service_name": "UF Medical Physiology Online",

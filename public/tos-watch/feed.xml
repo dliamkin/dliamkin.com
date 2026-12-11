@@ -5,8 +5,22 @@
     <link>https://dliamkin.com/projects/tos-watch</link>
     <description>Automated nightly monitoring of terms-of-service and policy documents. Entries describe detected changes in neutral, plain English. Not legal advice; not affiliated with any monitored service.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:53:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:37:38 GMT</lastBuildDate>
     <atom:link href="https://dliamkin.com/tos-watch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google · Privacy Policy - change detected 2026-12-11</title>
+      <link>https://dliamkin.com/projects/tos-watch</link>
+      <guid isPermaLink="false">google/privacy-policy/2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google's Privacy Policy was updated to add collection of age-range information from third parties, clarify anonymization of data used for service improvements, expand consent-based and harm-prevention data sharing to cover YouTube advertising and age-appropriate experiences, broaden collected device identifiers, add a Consumer Health Privacy Notice and references to Louisiana and Oklahoma state privacy laws, replace detailed language about legal request review with a link to separate disclosure policies, and clarify that activity data may be used to identify illegal content such as child sexual abuse material. (10 changes detected by automated comparison - see the full entry for excerpts and details.)</description>
+    </item>
+    <item>
+      <title>Anthropic · Privacy Policy - change detected 2026-12-11</title>
+      <link>https://dliamkin.com/projects/tos-watch</link>
+      <guid isPermaLink="false">anthropic/privacy-policy/2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic's Privacy Policy was updated to add disclosures about profile information, audio/dictation data handling with an audio-sharing opt-in for model training, automated AI-based review of account activity for safety, and broadened language around data flagging and third-party service data retrieval. (7 changes detected by automated comparison - see the full entry for excerpts and details.)</description>
+    </item>
     <item>
       <title>UF Medical Physiology Online · Privacy, Terms &amp; Cookies Policies - change detected 2026-12-07</title>
       <link>https://dliamkin.com/projects/tos-watch</link>
