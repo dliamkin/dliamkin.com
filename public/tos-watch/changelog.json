@@ -1,5 +1,32 @@
 [
   {
+    "id": "uf-policy-office/control-of-electronic-media-policy/2026-12-15",
+    "service_id": "uf-policy-office",
+    "service_name": "UF Policy Office",
+    "document_label": "Control of Electronic Media Policy",
+    "document_url": "https://policy.ufl.edu/policy/control-of-electronic-media/",
+    "detected_at": "2026-12-15",
+    "report": {
+      "substantive": true,
+      "cosmetic_note": null,
+      "changes": [
+        {
+          "title": "Removal of Media Sanitization Standard section",
+          "category": "other",
+          "new_excerpt": "History: New 3-7-2017, Reviewed 4-17-2024 (no amendments), Reviewed 12-17-2025 (no amendments), Amended 12-14-2026 (administrative).",
+          "old_excerpt": "Media sanitization and destruction will follow all University of Florida requirements for Records Retention",
+          "explanation": "The document previously contained a full Media Sanitization Standard section describing requirements for securely processing and destroying electronic media, including rules on clearing, purging, destroying, tracking, and record-keeping of sanitized media, along with related references and policy links. This entire section, including its purpose statement, standards, references, related policies, and PDF download links, has been removed from the document.",
+          "practical_effect": "Users and units relying on this document for specific requirements on how electronic media must be sanitized, tracked, or destroyed will no longer find those detailed standards and references here.",
+          "impact": "unclear",
+          "severity": "medium"
+        }
+      ],
+      "summary": "The Media Sanitization Standard section, which detailed requirements for securely clearing, purging, destroying, and tracking electronic media, has been removed from the document, along with its references and related policy links. The history log was updated to reflect an administrative amendment."
+    },
+    "model": "claude-sonnet-5",
+    "pipeline_version": "1.1.1"
+  },
+  {
     "id": "google/privacy-policy/2026-12-11",
     "service_id": "google",
     "service_name": "Google",
