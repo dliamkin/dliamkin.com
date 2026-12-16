@@ -1,18 +1,18 @@
 {
-  "audited_at": "2026-12-15T05:03:21.780Z",
+  "audited_at": "2026-12-16T03:44:47.322Z",
   "status": "warnings",
-  "summary": "All pages are visually intact on desktop and mobile with no layout breakage. Home performance slipped to 83 (now below the 85 threshold), joining note-structurer (81) and screenshot-to-primevue (80) as persistent underperformers driven by LCPs above 3.8 s; about and projects remain healthy.",
+  "summary": "All pages are visually intact on desktop and mobile with no layout breakage detected. Three pages continue to score below 85 on performance (/, /projects/note-structurer, /projects/screenshot-to-primevue) driven by LCPs above 4 s; about and projects remain healthy above 85.",
   "pages": [
     {
       "path": "/",
       "lighthouse": {
-        "performance": 83,
+        "performance": 81,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 3870.634,
+        "lcp_ms": 4028.926,
         "cls": 0.015,
-        "tbt_ms": 188.5
+        "tbt_ms": 217
       },
       "visual_findings": [],
       "visual_fingerprint": "Dark-themed single-page portfolio with a hero 'App' headline, stacked sections for skills, timeline, case studies, and a contact form at the bottom, rendering correctly on desktop and mobile."
@@ -20,16 +20,16 @@
     {
       "path": "/about",
       "lighthouse": {
-        "performance": 89,
+        "performance": 90,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 3449.006,
+        "lcp_ms": 3296.344,
         "cls": 0,
-        "tbt_ms": 46.5
+        "tbt_ms": 90
       },
       "visual_findings": [],
-      "visual_fingerprint": "About page with 'About Me' heading, a code-block card showing developer const object, stat counters (12+, 16+, 2, 7), an Engineering Culture particle-canvas section (dark on mobile), and a contact form footer — all correct on desktop and mobile."
+      "visual_fingerprint": "About page with 'About Me' heading, a code-block card showing the developer const object, stat counters (12+, 16+, 2, 7), an Engineering Culture particle-canvas section (dark on mobile), and a contact form footer — all correct on desktop and mobile."
     },
     {
       "path": "/projects",
@@ -38,9 +38,9 @@
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 3306.447,
+        "lcp_ms": 3304.728,
         "cls": 0,
-        "tbt_ms": 173
+        "tbt_ms": 166
       },
       "visual_findings": [],
       "visual_fingerprint": "Projects index with 'My Projects' heading, three featured latest builds (Token Field, Noise Translator, Tail Risk Lab) followed by a 3-column all-projects grid including ToS Watchdog, plus a contact form footer — intact on desktop and mobile."
@@ -48,13 +48,13 @@
     {
       "path": "/projects/note-structurer",
       "lighthouse": {
-        "performance": 81,
+        "performance": 82,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 4019.676,
+        "lcp_ms": 4259.602,
         "cls": 0,
-        "tbt_ms": 195
+        "tbt_ms": 112
       },
       "visual_findings": [],
       "visual_fingerprint": "Clinical Note Structurer detail page with breadcrumb nav, 'Evals: 10/10 passing' badge, two-panel demo (visit note textarea left, structured result placeholder right), collapsible JSON/architecture sections, and a contact form footer — intact on desktop and mobile."
@@ -62,39 +62,39 @@
     {
       "path": "/projects/screenshot-to-primevue",
       "lighthouse": {
-        "performance": 80,
+        "performance": 77,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 4178.867,
+        "lcp_ms": 4629.198,
         "cls": 0,
-        "tbt_ms": 188
+        "tbt_ms": 186.5
       },
       "visual_findings": [],
       "visual_fingerprint": "Screenshot → PrimeVue detail page with 'Evals: 5/5 passing' badge, dashed-border image drop zone, three sample screenshot thumbnails (Login form, Analytics dashboard, Pricing page) stacking correctly on mobile, output placeholder, collapsible sections, and a contact form footer — intact on desktop and mobile."
     }
   ],
   "score_deltas": [
-    "Home performance 86 → 83 (−3 pts, within jitter, but now below 85 threshold)",
-    "Home LCP 3603 ms → 3871 ms (+268 ms, mild increase)",
-    "Home TBT 178 ms → 189 ms (+11 ms, flat)",
-    "About performance 91 → 89 (−2 pts, within jitter, stable above 85)",
-    "About LCP 3284 ms → 3449 ms (+165 ms, flat)",
-    "About TBT 38 ms → 47 ms (+9 ms, flat)",
-    "Projects performance 90 → 88 (−2 pts, within jitter, stable above 85)",
-    "Projects LCP 3280 ms → 3306 ms (+26 ms, flat)",
-    "Projects TBT 97 ms → 173 ms (+76 ms, uptick but below concern threshold)",
-    "Note Structurer performance 82 → 81 (−1 pt, within jitter, persistent below 85)",
-    "Note Structurer LCP 4218 ms → 4020 ms (−198 ms, slight improvement)",
-    "Note Structurer TBT 110 ms → 195 ms (+85 ms, uptick)",
-    "Screenshot→PrimeVue performance 79 → 80 (+1 pt, within jitter, persistent below 85)",
-    "Screenshot→PrimeVue LCP 4541 ms → 4179 ms (−362 ms, improvement)",
-    "Screenshot→PrimeVue TBT 133 ms → 188 ms (+55 ms, uptick)"
+    "Home performance 83 → 81 (−2 pts, within jitter, persistent below 85)",
+    "Home LCP 3871 ms → 4029 ms (+158 ms, mild increase)",
+    "Home TBT 189 ms → 217 ms (+28 ms, slight uptick)",
+    "About performance 89 → 90 (+1 pt, within jitter, healthy above 85)",
+    "About LCP 3449 ms → 3296 ms (−153 ms, slight improvement)",
+    "About TBT 47 ms → 90 ms (+43 ms, uptick but below concern threshold)",
+    "Projects performance 88 → 88 (no change, stable above 85)",
+    "Projects LCP 3306 ms → 3305 ms (flat)",
+    "Projects TBT 173 ms → 166 ms (−7 ms, flat)",
+    "Note Structurer performance 81 → 82 (+1 pt, within jitter, persistent below 85)",
+    "Note Structurer LCP 4020 ms → 4260 ms (+240 ms, slight increase)",
+    "Note Structurer TBT 195 ms → 112 ms (−83 ms, improvement)",
+    "Screenshot→PrimeVue performance 80 → 77 (−3 pts, within jitter, persistent below 85)",
+    "Screenshot→PrimeVue LCP 4179 ms → 4629 ms (+450 ms, notable increase)",
+    "Screenshot→PrimeVue TBT 188 ms → 187 ms (flat)"
   ],
-  "top_fix": "Preload the hero/largest content element and defer non-critical scripts on /, /projects/note-structurer, and /projects/screenshot-to-primevue — all three now score below 85 with LCPs above 3.8 s; addressing the home page LCP is highest impact as it is the primary landing page.",
-  "should_file_issue": true,
-  "issue_title": "Home page performance dropped below 85 threshold (score: 83, LCP: 3871 ms)",
-  "issue_body": "## Performance regression — Home page (/)\n\n**Audit date:** 2026-12-15T05:02:45.849Z\n\nThe home page performance score has dropped to **83**, falling below the 85 threshold for the first time, with LCP rising to **3871 ms**. Combined with the two project detail pages that have been persistently below 85, three of five audited pages now fall under the threshold.\n\n### Affected pages\n| Page | Perf | LCP | TBT |\n|------|------|-----|-----|\n| `/` | 83 (was 86) | 3871 ms | 189 ms |\n| `/projects/note-structurer` | 81 (persistent) | 4020 ms | 195 ms |\n| `/projects/screenshot-to-primevue` | 80 (persistent) | 4179 ms | 188 ms |\n\n### Recommended fixes\n1. **Preload the hero/LCP element** on each affected page (`<link rel=\"preload\">` for the largest above-the-fold image or font).\n2. **Defer or code-split non-critical JS** to reduce TBT, particularly the scripts contributing to 188–195 ms TBT on the demo pages.\n3. **Serve next-gen image formats** (WebP/AVIF) and add explicit `width`/`height` attributes to avoid layout recalculation.\n4. Consider a **CDN edge cache** for the Cloudflare Worker API responses used by demo pages to reduce perceived load time.\n\n### Not a concern\n- Accessibility, best-practices, and SEO scores remain at 100 across all pages.\n- No visual breakage detected on desktop or mobile.",
-  "issue_fingerprint": "home-performance-below-85",
+  "top_fix": "Preload the hero/largest content element and defer non-critical scripts on /, /projects/note-structurer, and /projects/screenshot-to-primevue — all three score below 85 with LCPs above 4 s; the screenshot-to-primevue LCP has now risen to 4.6 s and its score is drifting toward 75, making it the highest-priority fix.",
+  "should_file_issue": false,
+  "issue_title": null,
+  "issue_body": null,
+  "issue_fingerprint": null,
   "error_reason": null
 }
