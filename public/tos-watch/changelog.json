@@ -1,5 +1,162 @@
 [
   {
+    "id": "reddit/user-agreement-us/2026-12-16",
+    "service_id": "reddit",
+    "service_name": "Reddit",
+    "document_label": "User Agreement (US)",
+    "document_url": "https://redditinc.com/policies/user-agreement",
+    "detected_at": "2026-12-16",
+    "report": {
+      "substantive": true,
+      "cosmetic_note": null,
+      "changes": [
+        {
+          "title": "Expanded definition of who is bound by the Terms",
+          "category": "account_and_termination",
+          "new_excerpt": "any person or entity that accesses or uses the Services, whether or not through an Account, whether by automated, agentic or any other means",
+          "old_excerpt": null,
+          "explanation": "The agreement now explicitly defines \"you\" to include any person or entity accessing the Services by any means, including automated or AI-agent-based access, not just human users with accounts.",
+          "practical_effect": "Automated tools, bots, and AI agents acting on a user's or third party's behalf are now explicitly bound by the Terms, not just account holders.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Access via any means now triggers agreement to Terms",
+          "category": "account_and_termination",
+          "new_excerpt": "By accessing or using our Services by any means, you agree to be bound by these Terms.",
+          "old_excerpt": "By accessing or using our Services, you agree to be bound by these Terms.",
+          "explanation": "The clause clarifies that agreeing to the Terms applies regardless of the method used to access or use the Services, including automated or agentic methods.",
+          "practical_effect": "Users or automated systems acting for them cannot avoid being bound by the Terms by using non-standard or automated access methods.",
+          "impact": "favors_provider",
+          "severity": "low"
+        },
+        {
+          "title": "License to use Services limited to official interfaces",
+          "category": "content_and_ip_rights",
+          "new_excerpt": "access and use the Services through the features and interfaces we make available for that purpose",
+          "old_excerpt": "access and use the Services",
+          "explanation": "The license granted to users is now limited specifically to using Reddit through the features and interfaces Reddit provides, rather than a general right to access and use the Services.",
+          "practical_effect": "Accessing Reddit through unofficial methods, such as unauthorized scraping tools or third-party interfaces, may fall outside the scope of the permitted license.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Expanded restriction on building competitive products",
+          "category": "content_and_ip_rights",
+          "new_excerpt": "including by providing copies, summaries, or outputs that substitute for the Services, except as permitted under any Additional Terms",
+          "old_excerpt": "access the Services or Content in order to build a similar or competitive website, product, or service, except as permitted under any Additional Terms",
+          "explanation": "The prohibition on using Reddit's Services or Content to build competing products now explicitly includes providing copies, summaries, or outputs that could substitute for Reddit's Services, which could cover AI-generated summaries or derivative tools.",
+          "practical_effect": "Users and third parties, including AI tools, are more clearly barred from creating summaries or outputs derived from Reddit content that could serve as a substitute for using Reddit directly.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Broadened content license for AI uses",
+          "category": "ai_and_automated_processing",
+          "new_excerpt": "this license includes the right to use Your Content for AI training, other AI uses, and machine learning models, as further described in our Public…",
+          "old_excerpt": "this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy",
+          "explanation": "The license Reddit holds over user-submitted content now explicitly extends beyond AI training to other unspecified AI uses, in addition to machine learning models.",
+          "practical_effect": "Reddit may use user-submitted content for a wider range of AI-related purposes beyond just training models.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Prohibition on automated or caused scraping and data collection for AI/product development",
+          "category": "ai_and_automated_processing",
+          "new_excerpt": "including to research, train, develop, maintain, or improve any products or services, except as permitted in these Terms or in a separate written agreement signed…",
+          "old_excerpt": "except as permitted in these Terms or in a separate agreement with Reddit (we conditionally grant permission to crawl the Services in accordance with the…",
+          "explanation": "The restriction on accessing, searching, or collecting data from the Services now explicitly covers causing others to do so, and explicitly includes using such data to research, train, develop, maintain, or improve products or services, with any exception now requiring a written agreement signed by Reddit rather than just \"a separate agreement.\"",
+          "practical_effect": "Users and third parties are more clearly barred from scraping or directing others to scrape Reddit content for purposes such as AI training, and any permitted exception requires a formal signed agreement.",
+          "impact": "favors_provider",
+          "severity": "high"
+        },
+        {
+          "title": "Prohibition on bypassing security and access controls",
+          "category": "other",
+          "new_excerpt": "that could bypass, override, or otherwise impair any security, technological, or access control measure (e.g. CAPTCHA, rate limit, or other technical measures)",
+          "old_excerpt": null,
+          "explanation": "A new restriction explicitly prohibits bypassing or impairing security or technical access controls such as CAPTCHAs or rate limits, in addition to the existing prohibition on interfering with or disabling the Services.",
+          "practical_effect": "Attempting to circumvent technical measures like CAPTCHAs or rate limits to access Reddit is now explicitly a violation of the Terms.",
+          "impact": "favors_provider",
+          "severity": "medium"
+        },
+        {
+          "title": "Broadened prohibition on abuse or fraud to include harm to users",
+          "category": "other",
+          "new_excerpt": "Use the Services in any manner that we reasonably believe to violate the rights of, or be an abuse of or fraud on Reddit, our…",
+          "old_excerpt": "Use the Services in any manner that we reasonably believe to be an abuse of or fraud on Reddit or any payment system.",
+          "explanation": "The prohibited conduct clause now also covers actions that violate the rights of, or constitute abuse or fraud against, other Reddit users, not just Reddit itself or payment systems.",
+          "practical_effect": "Conduct harming other users' rights can now be treated as a Terms violation under this clause, in addition to conduct harming Reddit or payment systems.",
+          "impact": "favors_provider",
+          "severity": "low"
+        },
+        {
+          "title": "Updated DMCA/copyright agent contact address",
+          "category": "content_and_ip_rights",
+          "new_excerpt": "548 Market Street, #16093San Francisco, CA 94104",
+          "old_excerpt": "303 2nd Street, Suite 500SSan Francisco, CA 94107",
+          "explanation": "Reddit's designated copyright agent mailing address has changed from one San Francisco address to another.",
+          "practical_effect": "Users sending copyright or trademark notices by mail must use the updated address to ensure proper delivery.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Broadened description of protected Materials",
+          "category": "content_and_ip_rights",
+          "new_excerpt": "The Services are owned and operated by Reddit (subject to ownership rights in Your Content and Third-Party Content).",
+          "old_excerpt": "The Services are owned and operated by Reddit.",
+          "explanation": "The ownership clause now explicitly carves out that Reddit's ownership of the Services is subject to users' and third parties' ownership rights in their own content, and the list of protected Materials now also includes technologies, features, and arrangements.",
+          "practical_effect": "The clause clarifies that while Reddit owns the platform and most elements of it, this does not override a user's or third party's ownership of their own submitted content.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "Expanded governing law clause to cover interpretation and enforcement disputes",
+          "category": "arbitration_and_disputes",
+          "new_excerpt": "including, but not limited to, disputes pertaining to the interpretation, performance, and enforcement of these Terms, will be governed by the laws of the State…",
+          "old_excerpt": "any claims you bring arising out of or relating to these Terms or the Services will be governed by the laws of the State of…",
+          "explanation": "The governing law provision now explicitly states that it covers disputes about the interpretation, performance, and enforcement of the Terms, in addition to claims generally arising out of or relating to the Terms or Services.",
+          "practical_effect": "This clarifies that essentially all types of disputes about the Terms, including how they are interpreted or enforced, are subject to California law and venue in San Francisco.",
+          "impact": "neutral",
+          "severity": "low"
+        },
+        {
+          "title": "New clause on third-party online terms not overriding Reddit's Terms",
+          "category": "other",
+          "new_excerpt": "these Terms control in the event of any conflict, regardless of whether those online terms are accepted before or after these Terms take effect",
+          "old_excerpt": null,
+          "explanation": "A new provision states that online terms governing Reddit's purchase or use of third-party products or services, including advertising services, cannot authorize activity otherwise prohibited by the Terms, and that the User Agreement controls in case of conflict.",
+          "practical_effect": "Users and partners cannot rely on separate third-party or advertising-related online terms to override restrictions set out in Reddit's User Agreement.",
+          "impact": "favors_provider",
+          "severity": "low"
+        },
+        {
+          "title": "New interpretive rules for construing the Terms",
+          "category": "other",
+          "new_excerpt": "No ambiguity will be construed against any party based on a claim that the party drafted the language.",
+          "old_excerpt": null,
+          "explanation": "A new section adds standard legal interpretive rules, including that terms like \"include\" and \"or\" are non-exhaustive or inclusive, and that ambiguities will not be construed against the drafting party.",
+          "practical_effect": "This limits a common legal argument users might otherwise make that ambiguous terms should be interpreted against Reddit as the drafter.",
+          "impact": "favors_provider",
+          "severity": "low"
+        },
+        {
+          "title": "Updated company mailing address",
+          "category": "other",
+          "new_excerpt": "Reddit, Inc.548 Market Street, #16093San Francisco, CA 94104United States",
+          "old_excerpt": null,
+          "explanation": "Reddit's listed corporate contact address has been updated.",
+          "practical_effect": "Users seeking to contact Reddit by mail should use the new address.",
+          "impact": "neutral",
+          "severity": "low"
+        }
+      ],
+      "summary": "Reddit's User Agreement was updated to broaden coverage to automated and AI-agent access, restrict scraping and data collection (especially for AI training or competing products), limit the license to use official interfaces, expand content licensing for AI uses, add security-bypass and user-protection prohibitions, and update contact addresses and interpretive/legal boilerplate language."
+    },
+    "model": "claude-sonnet-5",
+    "pipeline_version": "1.1.1"
+  },
+  {
     "id": "uf-policy-office/control-of-electronic-media-policy/2026-12-15",
     "service_id": "uf-policy-office",
     "service_name": "UF Policy Office",

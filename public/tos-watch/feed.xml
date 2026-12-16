@@ -5,8 +5,15 @@
     <link>https://dliamkin.com/projects/tos-watch</link>
     <description>Automated nightly monitoring of terms-of-service and policy documents. Entries describe detected changes in neutral, plain English. Not legal advice; not affiliated with any monitored service.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:46:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:48:00 GMT</lastBuildDate>
     <atom:link href="https://dliamkin.com/tos-watch/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Reddit · User Agreement (US) - change detected 2026-12-16</title>
+      <link>https://dliamkin.com/projects/tos-watch</link>
+      <guid isPermaLink="false">reddit/user-agreement-us/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reddit's User Agreement was updated to broaden coverage to automated and AI-agent access, restrict scraping and data collection (especially for AI training or competing products), limit the license to use official interfaces, expand content licensing for AI uses, add security-bypass and user-protection prohibitions, and update contact addresses and interpretive/legal boilerplate language. (14 changes detected by automated comparison - see the full entry for excerpts and details.)</description>
+    </item>
     <item>
       <title>UF Policy Office · Control of Electronic Media Policy - change detected 2026-12-15</title>
       <link>https://dliamkin.com/projects/tos-watch</link>
