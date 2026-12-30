@@ -1,15 +1,5 @@
 [
   {
-    "audited_at": "2026-09-10T12:57:28.450Z",
-    "status": "warnings",
-    "scores": {
-      "performance": 82,
-      "accessibility": 100,
-      "best_practices": 100,
-      "seo": 100
-    }
-  },
-  {
     "audited_at": "2026-09-11T12:51:42.103Z",
     "status": "warnings",
     "scores": {
@@ -894,6 +884,16 @@
     "status": "warnings",
     "scores": {
       "performance": 85,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100
+    }
+  },
+  {
+    "audited_at": "2026-12-30T16:04:21.825Z",
+    "status": "warnings",
+    "scores": {
+      "performance": 87,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100
