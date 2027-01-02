@@ -1,60 +1,60 @@
 {
-  "audited_at": "2027-01-01T16:41:33.408Z",
+  "audited_at": "2027-01-02T15:20:27.339Z",
   "status": "warnings",
-  "summary": "All pages are visually intact on desktop and mobile with no layout breakage detected. Performance scores show continued pressure: Home dropped to 79 (−6 pts from 85, now below the 85 threshold), About slipped to 87 (−5 pts, still above threshold), while the two project detail pages and Projects index remain stable near prior levels.",
+  "summary": "All pages are visually intact on desktop and mobile with no layout breakage detected. Home performance recovered strongly from 79 to 86 (TBT dropped from 274 ms to 62 ms), but Note Structurer (83) and Screenshot→PrimeVue (80) remain below the 85 threshold for multiple consecutive audits and warrant attention.",
   "pages": [
     {
       "path": "/",
       "lighthouse": {
-        "performance": 79,
+        "performance": 86,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 3930.916,
+        "lcp_ms": 3814.562,
         "cls": 0.015,
-        "tbt_ms": 274
+        "tbt_ms": 62
       },
       "visual_findings": [],
-      "visual_fingerprint": "Dark-themed single-page portfolio with a hero 'App Design' headline, stacked sections for skills, timeline, case studies, and a contact form footer, rendering correctly on desktop and mobile."
+      "visual_fingerprint": "Dark-themed single-page portfolio with a hero 'App' headline, stacked sections for skills, timeline, case studies, and a contact form footer, rendering correctly on desktop and mobile."
     },
     {
       "path": "/about",
       "lighthouse": {
-        "performance": 87,
+        "performance": 89,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 3457.605,
+        "lcp_ms": 3411.076,
         "cls": 0,
-        "tbt_ms": 109.5
+        "tbt_ms": 38
       },
       "visual_findings": [],
-      "visual_fingerprint": "About page with 'About Me' heading, a code-block card showing the developer const object, stat counters (12+, 16+, 2, 7), an Engineering Culture particle-canvas section (desktop shows particle canvas area, mobile collapses gracefully), and a contact form footer — all correct on desktop and mobile."
+      "visual_fingerprint": "About page with 'About Me' heading, a code-block card showing the developer const object, stat counters (12+, 16+, 2, 7), an Engineering Culture particle-canvas section, and a contact form footer — all correct on desktop and mobile."
     },
     {
       "path": "/projects",
       "lighthouse": {
-        "performance": 88,
+        "performance": 91,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 3305.502,
+        "lcp_ms": 3258.917,
         "cls": 0,
-        "tbt_ms": 171
+        "tbt_ms": 78
       },
       "visual_findings": [],
-      "visual_fingerprint": "Projects index with 'My Projects' heading, three featured latest builds (Token Field, Noise Translator, Tail Risk Lab) followed by a 3-column all-projects grid including ToS Watchdog, plus a contact form footer — intact on desktop and mobile."
+      "visual_fingerprint": "Projects index with 'My Projects' heading, three featured latest builds (Token Field, Noise Translator, Tail Risk Lab), a 3-column all-projects grid including ToS Watchdog, and a contact form footer — intact on desktop and mobile."
     },
     {
       "path": "/projects/note-structurer",
       "lighthouse": {
-        "performance": 82,
+        "performance": 83,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 4094.764,
+        "lcp_ms": 4182.452,
         "cls": 0,
-        "tbt_ms": 145
+        "tbt_ms": 91
       },
       "visual_findings": [],
       "visual_fingerprint": "Clinical Note Structurer detail page with breadcrumb nav, 'Evals: 10/10 passing' badge, two-panel demo (visit note textarea left, structured result placeholder right), collapsible JSON/architecture sections, and a contact form footer — intact on desktop and mobile."
@@ -62,39 +62,40 @@
     {
       "path": "/projects/screenshot-to-primevue",
       "lighthouse": {
-        "performance": 77,
+        "performance": 80,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100,
-        "lcp_ms": 4595.895,
+        "lcp_ms": 4488.831,
         "cls": 0,
-        "tbt_ms": 191
+        "tbt_ms": 108
       },
       "visual_findings": [],
       "visual_fingerprint": "Screenshot → PrimeVue detail page with 'Evals: 5/5 passing' badge, dashed-border image drop zone, three sample screenshot thumbnails (Login form, Analytics dashboard, Pricing page) stacking correctly on mobile, output placeholder, collapsible sections, and a contact form footer — intact on desktop and mobile."
     }
   ],
   "score_deltas": [
-    "Home performance 85 → 79 (−6 pts, exceeds jitter threshold, now below 85)",
-    "Home LCP 3885 ms → 3931 ms (+46 ms, flat, healthy)",
-    "Home TBT 109 ms → 274 ms (+165 ms, notable spike, worth monitoring)",
-    "About performance 92 → 87 (−5 pts, at jitter boundary, still above 85)",
-    "About LCP 3132 ms → 3458 ms (+326 ms, uptick, worth monitoring)",
-    "About TBT 51 ms → 109.5 ms (+58.5 ms, uptick, still low in absolute terms)",
-    "Projects performance 90 → 88 (−2 pts, within jitter, healthy)",
-    "Projects LCP 3283 ms → 3306 ms (+23 ms, flat, healthy)",
-    "Projects TBT 106 ms → 171 ms (+65 ms, uptick, still acceptable)",
-    "Note Structurer performance 81 → 82 (+1 pt, within jitter, still below 85 threshold)",
-    "Note Structurer LCP 4226 ms → 4095 ms (−131 ms, slight improvement)",
-    "Note Structurer TBT 138 ms → 145 ms (+7 ms, flat)",
-    "Screenshot→PrimeVue performance 79 → 77 (−2 pts, within jitter, still below 85 threshold)",
-    "Screenshot→PrimeVue LCP 4592 ms → 4596 ms (+4 ms, flat, still highest LCP on site)",
-    "Screenshot→PrimeVue TBT 137 ms → 191 ms (+54 ms, uptick, worth monitoring)"
+    "Home performance 79 → 86 (+7 pts, strong recovery, now above 85 threshold)",
+    "Home LCP 3931 ms → 3815 ms (−116 ms, improvement)",
+    "Home TBT 274 ms → 62 ms (−212 ms, major improvement, regression resolved)",
+    "Home CLS 0.015 → 0.015 (flat)",
+    "About performance 87 → 89 (+2 pts, within jitter, healthy)",
+    "About LCP 3458 ms → 3411 ms (−47 ms, flat, healthy)",
+    "About TBT 109.5 ms → 38 ms (−71.5 ms, improved)",
+    "Projects performance 88 → 91 (+3 pts, within jitter, healthy)",
+    "Projects LCP 3306 ms → 3259 ms (−47 ms, flat, healthy)",
+    "Projects TBT 171 ms → 78 ms (−93 ms, improved)",
+    "Note Structurer performance 82 → 83 (+1 pt, within jitter, still below 85 threshold for 3+ audits)",
+    "Note Structurer LCP 4095 ms → 4182 ms (+87 ms, flat)",
+    "Note Structurer TBT 145 ms → 91 ms (−54 ms, improved)",
+    "Screenshot→PrimeVue performance 77 → 80 (+3 pts, within jitter, still below 85 threshold for 3+ audits)",
+    "Screenshot→PrimeVue LCP 4596 ms → 4489 ms (−107 ms, slight improvement, still highest LCP on site)",
+    "Screenshot→PrimeVue TBT 191 ms → 108 ms (−83 ms, improved)"
   ],
-  "top_fix": "Investigate the Home page TBT spike (109 ms → 274 ms) and performance drop (85 → 79) — likely caused by undeferred third-party or hero-section scripts; reducing main-thread blocking on the home page would raise the most visible score and also benefit LCP across all pages.",
+  "top_fix": "Improve LCP on the two project detail pages (Note Structurer 4182 ms, Screenshot→PrimeVue 4489 ms) — both have sat below the 85 performance threshold for multiple consecutive audits; preloading the hero image/font or deferring non-critical scripts would likely push both pages above 85.",
   "should_file_issue": true,
-  "issue_title": "Home page performance dropped below 85 (score 79, TBT spiked to 274 ms)",
-  "issue_body": "# Home Page Performance Regression\\n\\n**Audit date:** 2027-01-01\\n**Page:** `/`\\n**Previous score:** 85 | **Current score:** 79 (−6 pts, exceeds the 5-pt regression threshold)\\n\\n## Key metrics\\n| Metric | Previous | Current | Δ |\\n|---|---|---|---|\\n| Performance | 85 | 79 | −6 |\\n| LCP | 3885 ms | 3931 ms | +46 ms |\\n| TBT | 109 ms | 274 ms | **+165 ms** |\\n| CLS | 0.015 | 0.015 | flat |\\n\\n## Likely cause\\nThe TBT jump from 109 ms to 274 ms is the primary driver of the performance score drop. This suggests a script (first-party or third-party) is now blocking the main thread longer during page load — possibly an animation, canvas initialisation, or analytics tag that was not previously deferred.\\n\\n## Suggested fixes\\n1. Audit main-thread tasks in Chrome DevTools Performance panel on the home page.\\n2. Defer or async-load any non-critical scripts (e.g., particle/canvas animation, analytics).\\n3. Code-split the hero section if it imports large dependencies eagerly.\\n4. Consider lazy-loading below-the-fold sections to reduce initial parse/execute cost.\\n\\n## Context\\nNote Structurer (82) and Screenshot→PrimeVue (77) remain below 85 for multiple consecutive audits and should also be addressed, but the Home page regression is the highest-priority item this week as it is the primary landing page.",
-  "issue_fingerprint": "home-performance-tbt-regression",
+  "issue_title": "Project detail pages persistently below performance 85 (Note Structurer 83, Screenshot→PrimeVue 80)",
+  "issue_body": "# Project Detail Pages: Persistent Performance Below 85\\n\\n**Audit date:** 2027-01-02\\n**Pages:** `/projects/note-structurer`, `/projects/screenshot-to-primevue`\\n\\n## Current scores\\n| Page | Performance | LCP | TBT |\\n|---|---|---|---|\\n| Note Structurer | 83 | 4182 ms | 91 ms |\\n| Screenshot→PrimeVue | 80 | 4489 ms | 108 ms |\\n\\n## History\\nBoth pages have been below the 85 threshold for at least 3 consecutive audits (Note Structurer: 81 → 82 → 83; Screenshot→PrimeVue: 79 → 77 → 80). While TBT has improved site-wide following the Home page fix, LCP on these two pages remains the primary drag — both exceed 4 seconds on mobile.\\n\\n## Likely causes\\n- Large or unoptimised hero/above-the-fold assets (images, fonts) not preloaded.\\n- Demo UI widgets (canvas, drag-drop zones) adding parse/execute cost before LCP element is painted.\\n- No explicit `fetchpriority=\\\"high\\\"` or `<link rel=\\\"preload\\\">` on the LCP resource.\\n\\n## Suggested fixes\\n1. Identify the LCP element on each page (likely a heading font or above-the-fold image) and add `<link rel=\\\"preload\\\">` or `fetchpriority=\\\"high\\\"`.\\n2. Lazy-load the interactive demo widgets (textarea, drag-drop zone) so they don't block initial paint.\\n3. Ensure web fonts are `display: swap` and subsetted.\\n4. Consider serving images in WebP/AVIF with explicit `width`/`height` to avoid layout shifts.\\n\\n## Priority\\nMedium — these are project showcase pages visited by potential employers/clients. Bringing them above 85 removes the warning status from the nightly audit.",
+  "issue_fingerprint": "project-detail-pages-performance-below-85",
   "error_reason": null
 }
